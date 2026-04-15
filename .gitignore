@@ -1,0 +1,34 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+
+# Django / local data
+*.sqlite3
+.env
+.env.*
+local_settings.py
+
+# Node / frontend build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs / editors
+*.log
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Other local projects in this folder (not part of HOS deliverable)
+django_task_manager/
